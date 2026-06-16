@@ -1,5 +1,7 @@
 # SekreAI (Asisten Administrasi & Dokumen Kegiatan)
 
+![SekreAI](./SekreAI.png)
+
 SekreAI adalah platform asisten penulisan administrasi dan draf penunjang kegiatan (MICE/Event) bagi organisasi, kepanitiaan, dan staf administrasi di Indonesia. Sistem ini dirancang untuk menyederhanakan birokrasi, menghemat waktu panitia, serta memastikan rincian teknis tidak terlewatkan.
 
 ---
