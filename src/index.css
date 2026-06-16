@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root, [data-theme=retrograde] {
+  --color-brand-purple: #c455eb;
+  --color-brand-purple-inverted: #6ab8ff;
+  --color-brand-blue: #2173be;
+  --color-brand-blue-inverted: #6ab8ff;
+  --color-brand-coral: #eb5b55;
+  --color-brand-coral-inverted: #6ab8ff;
+  --color-brand-orange: #f09236;
+  --color-brand-orange-inverted: #6ab8ff;
+  --color-brand-green: #529a6a;
+  --color-brand-green-inverted: #6ab8ff;
+  --color-surface-neutral: #e6e6e6;
+  --color-surface-light: #c0c0c0;
+  --color-surface-primary: #6db0b0;
+  --color-surface-dim: #40a5a5;
+  --color-surface-alt: #101e4c;
+  --color-surface-inverted: #101e4c;
+  --color-content-primary: #020409;
+  --color-content-secondary: #404040;
+  --color-content-tertiary: #727272;
+  --color-content-disabled: #004c4d;
+  --color-content-light: #e6e6e6;
+  --color-content-light-2: #02b5b7;
+  --color-content-dark: #020409;
+  --color-content-inverted: #e6e6e6;
+  --color-border-primary: #020303;
+  --color-border-secondary: #283333;
+  --color-border-tertiary: #4b7b7c;
+  --color-border-inverted: #e6e6e6;
+  --color-border-disabled: #4c5555;
+  --button-primary-surface: #101e4c;
+  --button-primary-surface-hover: #1d3480;
+  --button-primary-surface-pressed: #101c44;
+  --button-primary-surface-disabled: #66a8a8;
+  --button-primary-content: #fff;
+  --button-primary-content-pressed: #ccc;
+  --button-primary-content-disabled: #3f7f7f;
+  --button-surface: transparent;
+  --button-surface-disabled: transparent;
+  --button-surface-hover: #fff;
+  --button-surface-pressed: #deded9;
+  --button-border: #020409;
+  --button-border-hover: #01298e;
+  --button-border-pressed: #020409;
+  --button-border-disabled: #3d7777;
+  --button-content: #020409;
+  --button-content-hover: #01298e;
+  --button-content-disabled: #3d7777;
+  --button-content-pressed: #020409;
+  --button-primary-alt-surface: #c0c0c0;
+  --button-primary-alt-surface-hover: #f8f8f7;
+  --button-primary-alt-surface-pressed: #9a9a9a;
+  --button-primary-alt-surface-disabled: #5e6681;
+  --button-primary-alt-content: #101e4c;
+  --button-primary-alt-content-pressed: #282825;
+  --button-primary-alt-content-disabled: #848b9f;
+  --button-surface-alt: transparent;
+  --button-surface-disabled-alt: transparent;
+  --button-surface-hover-alt: #1e3376;
+  --button-surface-pressed-alt: #0e1b44;
+  --button-border-alt: #c0c0c0;
+  --button-border-hover-alt: #fff;
+  --button-border-pressed-alt: #ecece9;
+  --button-border-disabled-alt: #5e6681;
+  --button-content-alt: #c0c0c0;
+  --button-content-hover-alt: #fff;
+  --button-content-disabled-alt: #5e6681;
+  --button-content-pressed-alt: #c0c0c0;
+  --color-surface-error: #ecc7c3;
+  --color-surface-success: #bbdaca;
+  --color-surface-idle: #abccfb;
+  --color-surface-warning: #f5ddaf;
+  --color-content-error: #b81a14;
+  --color-content-success: #057b40;
+  --color-content-idle: #204479;
+  --color-content-warning: #5d4312;
+  --color-border-error: #b81a14;
+  --color-border-success: #057b40;
+  --color-system-highlight-selection: #adcfff;
+  --color-system-highlight-comment-idle: #faedbd;
+  --color-system-highlight-comment-active: #eedb8c;
+  --color-system-highlight-comment-resolved: #ccc;
+  --shadow-xs: 0 0 16px 2px rgb(143 143 137/4%);
+  --shadow-s: 0 0 12px 2px rgb(143 143 137/8%);
+  --shadow-m: 0 0 8px 2px rgb(143 143 137/8%),0 2px 12px 0 rgb(143 143 137/8%);
+  --shadow-l: 0 0 16px 2px rgb(143 143 137/10%),0 4px 24px 2px rgb(143 143 137/4%);
+  --shadow-xl: 0 -3.988px 11.965px 0 rgb(143 143 137/4%),1.994px -1.994px 19.941px 0 rgb(143 143 137/4%),0 3.988px 11.965px 0 rgb(143 143 137/4%),-1.994px 1.994px 11.965px 0 rgb(143 143 137/12%);
+  --color-highlighter-purple: #dfabf2;
+  --color-highlighter-blue: #a2ccf1;
+  --color-highlighter-cyan: #a4e3ef;
+  --color-highlighter-green: #ace1bb;
+  --color-highlighter-yellow: #f6e3aa;
+  --color-highlighter-orange: #f1c9a3;
+  --color-highlighter-coral: #f9b9b6;
+  --color-highlighter-pink: #f7c3d8;
+  --color-highlighter-grey: #c2c2c2;
+  --color-surface-main: var(--color-surface-primary);
+  --color-surface-writing: var(--color-surface-neutral);
+}
+
+@theme {
+  --color-brand-purple: var(--color-brand-purple);
+  --color-brand-blue: var(--color-brand-blue);
+  --color-brand-coral: var(--color-brand-coral);
+  --color-brand-orange: var(--color-brand-orange);
+  --color-brand-green: var(--color-brand-green);
+  
+  --color-surface-neutral: var(--color-surface-neutral);
+  --color-surface-light: var(--color-surface-light);
+  --color-surface-primary: var(--color-surface-primary);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-surface-alt: var(--color-surface-alt);
+  
+  --color-content-primary: var(--color-content-primary);
+  --color-content-secondary: var(--color-content-secondary);
+  --color-content-tertiary: var(--color-content-tertiary);
+  
+  /* Redefine primary colors to match retrograde deep navy */
+  --color-indigo-50: #f0f5fa;
+  --color-indigo-100: var(--color-surface-neutral);
+  --color-indigo-150: var(--color-surface-light);
+  --color-indigo-200: var(--color-system-highlight-selection);
+  --color-indigo-500: var(--color-brand-blue);
+  --color-indigo-600: var(--button-primary-surface);
+  --color-indigo-700: var(--button-primary-surface-hover);
+  --color-indigo-800: var(--button-primary-surface-pressed);
+  --color-indigo-900: var(--color-surface-alt);
+  --color-indigo-950: var(--color-content-dark);
+
+  /* Overwrite success and warnings */
+  --color-emerald-50: var(--color-surface-success);
+  --color-emerald-600: var(--color-content-success);
+  --color-emerald-700: var(--color-border-success);
+  
+  --color-amber-50: var(--color-surface-warning);
+  --color-amber-600: var(--color-content-warning);
+  --color-amber-700: var(--color-content-warning);
+  
+  --color-rose-50: var(--color-surface-error);
+  --color-rose-600: var(--color-content-error);
+  --color-rose-700: var(--color-border-error);
+
+  /* Overwrite slate components with Retrograde neutrals */
+  --color-slate-50: #f4f4f3;
+  --color-slate-100: var(--color-surface-neutral);
+  --color-slate-150: #d6d6d4;
+  --color-slate-200: var(--color-surface-light);
+  --color-slate-400: var(--color-content-tertiary);
+  --color-slate-500: var(--color-content-tertiary);
+  --color-slate-600: var(--color-content-secondary);
+  --color-slate-700: var(--color-content-secondary);
+  --color-slate-800: var(--color-content-secondary);
+  --color-slate-900: var(--color-content-primary);
+  
+  --font-sans: "Inter", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: #020409 !important;
+  }
+  
+  /* Hide UI chrome wrappers, sidebars, utilities, headers, footers and tabs */
+  header, footer, aside, nav, 
+  #sleek-sidebar, #sleek-header, #sleek-workspace-sidebar,
+  button, [role="tabpanel"] > div:not(#document-rendered-content),
+  #offline-mode-warning-badge, #validation-error-banner, #health-widget-card,
+  .no-print {
+    display: none !important;
+    height: 0 !important;
+    width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+
+  /* Target the absolute document viewer to expand to standard full width printable area */
+  #sleek-workspace-body, #sleek-content-viewer {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  #document-rendered-content {
+    display: block !important;
+    width: 100% !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  /* Force standard elegant sheet layout inside the viewport displaying documents */
+  #document-rendered-content > div {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 2cm !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: white !important;
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Prevent awkward layout page-breaks inside crucial section items */
+  h1, h2, h3, h4, h5, table, thead, tr, th {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  
+  h1, h2, h3, h4 {
+    page-break-after: avoid !important;
+    break-after: avoid-page !important;
+    color: #101e4c !important;
+    margin-top: 24pt !important;
+    margin-bottom: 12pt !important;
+  }
+
+  p, li {
+    page-break-inside: auto !important;
+    break-inside: auto !important;
+  }
+
+  /* Better styling for printed tables and grids */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  th, td {
+    border: 1px solid #727272 !important;
+    padding: 6pt 10pt !important;
+    text-align: left !important;
+  }
+
+  /* Re-align fonts & size definitions on target printing paper */
+  @page {
+    size: A4;
+    margin: 0;
+  }
+}
